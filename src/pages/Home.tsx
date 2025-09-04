@@ -43,6 +43,7 @@ const Home = () => {
       <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-4">
         Beyond <span className="text-[#00C896]">Future</span> 
       </h1>
+      <p className='text-gray-300 font-bold'>SPACE ZERO ARTIFICIAL INTELLIGENCE</p>
       <p className="text-lg md:text-xl text-gray-300 mb-8 font-light">
         "The fusion of artificial intelligence and human ingenuity creates limitless possibilities for a sustainable tomorrow."
       </p>
